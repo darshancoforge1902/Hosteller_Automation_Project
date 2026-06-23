@@ -1,0 +1,8 @@
+11:53:26.692 [main] DEBUG stepDefinations.A_LoginStep - URL launched
+11:53:28.331 [main] DEBUG stepDefinations.A_LoginStep - Window Maximized
+11:53:50.986 [main] DEBUG stepDefinations.A_LoginStep - Reached Method
+11:53:53.517 [main] DEBUG stepDefinations.A_LoginStep - URL launched
+11:53:53.601 [main] DEBUG stepDefinations.A_LoginStep - Window Maximized
+11:58:49.415 [TestNG-PoolService-1] DEBUG stepDefinations.A_LoginStep - Reached Method
+11:58:49.415 [TestNG-PoolService-2] DEBUG stepDefinations.A_LoginStep - Reached Method
+11:58:49.415 [TestNG-PoolService-3] DEBUG stepDefinations.A_LoginStep - Reached Method

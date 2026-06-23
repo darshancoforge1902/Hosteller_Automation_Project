@@ -1,0 +1,6 @@
+11:58:51.591 [TestNG-PoolService-2] DEBUG stepDefinations.A_LoginStep - URL launched
+11:58:51.632 [TestNG-PoolService-3] DEBUG stepDefinations.A_LoginStep - URL launched
+11:58:52.070 [TestNG-PoolService-1] DEBUG stepDefinations.A_LoginStep - URL launched
+11:58:52.140 [TestNG-PoolService-2] DEBUG stepDefinations.A_LoginStep - Window Maximized
+11:58:52.150 [TestNG-PoolService-3] DEBUG stepDefinations.A_LoginStep - Window Maximized
+11:58:52.169 [TestNG-PoolService-1] DEBUG stepDefinations.A_LoginStep - Window Maximized
